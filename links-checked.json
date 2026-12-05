@@ -1,26 +1,26 @@
 {
  "links": {
-  "https://elsinoretheatre.com/": "2026-12-02",
-  "https://pentacletheatre.org/": "2026-12-02",
-  "https://purchase.pentacletheatre.org/EventAvailability?EventId=3401": "2026-12-02",
-  "https://purchase.pentacletheatre.org/EventAvailability?EventId=7801": "2026-12-02",
-  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8001": "2026-12-02",
-  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8201": "2026-12-02",
-  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8202": "2026-12-02",
-  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8401": "2026-12-02",
-  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8601": "2026-12-02",
-  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8801": "2026-12-02",
-  "https://www.elsinoretheatre.com/": "2026-12-02",
-  "https://www.orsymphony.org/": "2026-12-02"
+  "https://elsinoretheatre.com/": "2026-12-05",
+  "https://pentacletheatre.org/": "2026-12-05",
+  "https://purchase.pentacletheatre.org/EventAvailability?EventId=3401": "2026-12-05",
+  "https://purchase.pentacletheatre.org/EventAvailability?EventId=7801": "2026-12-05",
+  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8001": "2026-12-05",
+  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8201": "2026-12-05",
+  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8202": "2026-12-05",
+  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8401": "2026-12-05",
+  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8601": "2026-12-05",
+  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8801": "2026-12-05",
+  "https://www.elsinoretheatre.com/": "2026-12-05",
+  "https://www.orsymphony.org/": "2026-12-05"
  },
  "guard": {
-  "https://goducks.com/sports/football/schedule": "2026-12-01",
-  "https://goducks.com/sports/mens-basketball/schedule": "2026-12-01",
-  "https://goducks.com/sports/womens-basketball/schedule": "2026-12-01",
-  "https://osubeavers.com/sports/football/schedule": "2026-12-01",
-  "https://osubeavers.com/sports/mens-basketball/schedule": "2026-12-01",
-  "https://pentacletheatre.org/": "2026-12-01",
-  "https://www.elsinoretheatre.com/": "2026-12-01",
-  "https://www.orsymphony.org/": "2026-12-01"
+  "https://goducks.com/sports/football/schedule": "2026-12-05",
+  "https://goducks.com/sports/mens-basketball/schedule": "2026-12-05",
+  "https://goducks.com/sports/womens-basketball/schedule": "2026-12-05",
+  "https://osubeavers.com/sports/football/schedule": "2026-12-05",
+  "https://osubeavers.com/sports/mens-basketball/schedule": "2026-12-05",
+  "https://pentacletheatre.org/": "2026-12-05",
+  "https://www.elsinoretheatre.com/": "2026-12-05",
+  "https://www.orsymphony.org/": "2026-12-05"
  }
 }
