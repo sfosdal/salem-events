@@ -1,17 +1,17 @@
 {
  "links": {
-  "https://elsinoretheatre.com/": "2026-12-08",
-  "https://pentacletheatre.org/": "2026-12-08",
-  "https://purchase.pentacletheatre.org/EventAvailability?EventId=3401": "2026-12-08",
-  "https://purchase.pentacletheatre.org/EventAvailability?EventId=7801": "2026-12-08",
-  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8001": "2026-12-08",
-  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8201": "2026-12-08",
-  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8202": "2026-12-08",
-  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8401": "2026-12-08",
-  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8601": "2026-12-08",
-  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8801": "2026-12-08",
-  "https://www.elsinoretheatre.com/": "2026-12-08",
-  "https://www.orsymphony.org/": "2026-12-08"
+  "https://elsinoretheatre.com/": "2026-12-11",
+  "https://pentacletheatre.org/": "2026-12-11",
+  "https://purchase.pentacletheatre.org/EventAvailability?EventId=3401": "2026-12-11",
+  "https://purchase.pentacletheatre.org/EventAvailability?EventId=7801": "2026-12-11",
+  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8001": "2026-12-11",
+  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8201": "2026-12-11",
+  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8202": "2026-12-11",
+  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8401": "2026-12-11",
+  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8601": "2026-12-11",
+  "https://purchase.pentacletheatre.org/EventAvailability?EventId=8801": "2026-12-11",
+  "https://www.elsinoretheatre.com/": "2026-12-11",
+  "https://www.orsymphony.org/": "2026-12-11"
  },
  "guard": {
   "https://goducks.com/sports/football/schedule": "2026-12-09",
