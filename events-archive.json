@@ -346,6 +346,14 @@
    "time": "19:30",
    "url": "https://purchase.pentacletheatre.org/EventAvailability?EventId=3401",
    "type": "arts"
+  },
+  {
+   "venue": "Willamette Heritage Center",
+   "title": "Sensory-Friendly Santa",
+   "date": "2026-12-14",
+   "time": "11:00",
+   "url": "https://www.willametteheritage.org/calendar/sensory-friendly-santa-2/",
+   "type": "community"
   }
  ]
 }
