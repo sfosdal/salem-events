@@ -354,6 +354,14 @@
    "time": "11:00",
    "url": "https://www.willametteheritage.org/calendar/sensory-friendly-santa-2/",
    "type": "community"
+  },
+  {
+   "venue": "Rose Auditorium",
+   "title": "Oregon Symphony",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.orsymphony.org/",
+   "type": "concert"
   }
  ]
 }
